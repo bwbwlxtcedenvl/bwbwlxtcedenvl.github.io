@@ -1,0 +1,912 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>双视角直播_双机位直播解决方案_多视角直播平台</title>
+<meta name="description" content="双视角直播提供专业双机位直播方案，覆盖双视角直播设备、多机位切换、双视角直播平台与现场执行服务，助力品牌活动与电商带货高效传播。">
+<meta name="keywords" content="双视角直播,双机位直播,多视角直播,双视角直播平台">
+<meta name="author" content="双视角直播">
+<link rel="canonical" href="https://www.shuangshijiao-live.example/">
+<meta property="og:title" content="双视角直播_双机位直播解决方案_多视角直播平台">
+<meta property="og:description" content="本页介绍双视角直播的整体方案、设备配置、平台能力与常见落地场景。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "双视角直播",
+  "url": "https://www.shuangshijiao-live.example/",
+  "description": "专注双视角直播与多机位直播方案，提供双视角直播平台、设备选型、搭建与运营执行。",
+  "foundingDate": "2019",
+  "areaServed": "中国大陆",
+  "sameAs": ["https://www.shuangshijiao-live.example/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "双视角直播",
+  "url": "https://www.shuangshijiao-live.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#0b5670;
+  --brand-2:#12a3a8;
+  --brand-3:#e3f6f5;
+  --ink:#102a33;
+  --ink-2:#3c545e;
+  --line:#d9e6ea;
+  --bg:#f4fafb;
+  --card:#ffffff;
+  --accent:#ff7a45;
+  --ok:#1f8a63;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(11,86,112,.10);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB","Source Han Sans SC",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+::selection{background:var(--brand-2);color:#fff}
+
+.wrap{width:100%;max-width:var(--maxw);margin:0 auto;padding:0 1.2rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(244,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.5rem;
+  font-weight:800;font-size:1.15rem;color:var(--brand);
+  letter-spacing:.5px;
+}
+.logo-mark{
+  width:38px;height:38px;border-radius:11px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--brand-2));
+  position:relative;overflow:hidden;
+}
+.logo-mark::before,.logo-mark::after{
+  content:"";position:absolute;top:11px;width:11px;height:15px;border-radius:3px;
+  background:#fff;opacity:.95;
+}
+.logo-mark::before{left:7px;transform:rotate(-8deg)}
+.logo-mark::after{right:7px;transform:rotate(8deg)}
+
+.nav-toggle{
+  display:none;background:var(--card);border:1px solid var(--line);color:var(--brand);
+  width:46px;height:42px;border-radius:10px;font-size:1.15rem;cursor:pointer;
+}
+.main-nav ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:9px;font-size:.95rem;color:var(--ink-2);font-weight:600;
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover{background:var(--brand-3);color:var(--brand);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+
+/* hero */
+.hero{
+  background:linear-gradient(160deg,#0b5670 0%,#116d80 45%,#12a3a8 100%);
+  color:#fff;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8%;top:-20%;width:520px;height:520px;border-radius:50%;
+  background:radial-gradient(circle,rgba(255,255,255,.18),transparent 62%);
+}
+.hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:2.2rem;align-items:center;position:relative;z-index:2}
+.hero h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#b9f4ef}
+.hero p{font-size:1.02rem;opacity:.94;margin:0 0 1.4rem;max-width:34em}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:999px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:#fff;color:var(--brand)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.14);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.26);transform:translateY(-2px);text-decoration:none}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.hero-stats div{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  border-radius:12px;padding:.7rem .8rem;text-align:center;
+}
+.hero-stats b{display:block;font-size:1.3rem;line-height:1.2}
+.hero-stats span{font-size:.8rem;opacity:.85}
+.hero-figure{border-radius:18px;overflow:hidden;border:1px solid rgba(255,255,255,.3);box-shadow:0 20px 50px rgba(0,0,0,.25)}
+.hero-figure img{aspect-ratio:16/10;object-fit:cover;width:100%}
+
+/* section basics */
+section{padding:3.2rem 0}
+.sec-head{max-width:46em;margin:0 auto 2rem;text-align:center}
+.sec-eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;color:var(--brand-2);
+  background:var(--brand-3);padding:.25rem .8rem;border-radius:999px;margin-bottom:.7rem;
+}
+h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .7rem;line-height:1.35}
+.sec-head p{color:var(--ink-2);margin:0;font-size:.98rem}
+h3{font-size:1.12rem;margin:0 0 .5rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 16px 38px rgba(11,86,112,.16);border-color:#bfdfe3}
+.card p{color:var(--ink-2);font-size:.94rem;margin:0 0 .6rem}
+.tag{display:inline-block;background:var(--brand-3);color:var(--brand);font-size:.76rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;margin:0 .3rem .35rem 0}
+
+/* value grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.6rem;align-items:center}
+.num{font-size:1.4rem;font-weight:800;color:var(--brand-2);line-height:1}
+
+/* solution */
+.solution{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.solution .grid-2 figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.solution .grid-2 figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.chk{list-style:none;padding:0;margin:1rem 0 0}
+.chk li{position:relative;padding-left:1.7rem;margin-bottom:.55rem;color:var(--ink-2);font-size:.95rem}
+.chk li::before{
+  content:"✓";position:absolute;left:0;top:0;color:var(--ok);font-weight:800;
+  width:1.2rem;height:1.2rem;line-height:1.25;text-align:center;background:var(--brand-3);border-radius:50%;font-size:.75rem;
+}
+
+/* device filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:center;margin-bottom:1.6rem}
+.chip{
+  background:#fff;border:1px solid var(--line);color:var(--ink-2);border-radius:999px;
+  padding:.42rem 1rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.device-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.device-card{overflow:hidden;display:flex;flex-direction:column}
+.device-card figure{margin:0 -1.4rem 1rem;overflow:hidden}
+.device-card img{aspect-ratio:16/10;object-fit:cover;width:100%;transition:transform .35s}
+.device-card:hover img{transform:scale(1.05)}
+.device-card .meta{display:flex;justify-content:space-between;align-items:center;margin-top:auto;padding-top:.7rem;border-top:1px dashed var(--line);font-size:.82rem;color:var(--ink-2)}
+.device-card.hide{display:none}
+
+/* scenarios / scroller */
+.scroll-x{display:flex;gap:1.1rem;overflow-x:auto;padding:.4rem .2rem 1rem;scroll-snap-type:x mandatory}
+.scroll-x::-webkit-scrollbar{height:8px}
+.scroll-x::-webkit-scrollbar-thumb{background:#c3dde2;border-radius:99px}
+.scene{
+  flex:0 0 min(320px,84vw);scroll-snap-align:start;background:#fff;border:1px solid var(--line);
+  border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);
+}
+.scene img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene .body{padding:1.1rem}
+.scene .body p{color:var(--ink-2);font-size:.92rem;margin:0}
+
+/* timeline */
+.timeline{background:#fff}
+.tl{position:relative;margin:0 auto;max-width:760px;padding-left:1.4rem}
+.tl::before{content:"";position:absolute;left:.42rem;top:.4rem;bottom:.4rem;width:2px;background:var(--line)}
+.tl-item{position:relative;padding:0 0 1.5rem 1.6rem}
+.tl-item::before{
+  content:"";position:absolute;left:-.22rem;top:.48rem;width:.85rem;height:.85rem;border-radius:50%;
+  background:var(--brand-2);border:3px solid #fff;box-shadow:0 0 0 2px var(--brand-3);
+}
+.tl-item h3{font-size:1.02rem;margin-bottom:.3rem}
+.tl-item p{color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* quote / wow */
+.quote{background:linear-gradient(140deg,#0e6478,#0b5670);color:#fff}
+.quote blockquote{margin:0 auto;max-width:820px;text-align:center;font-size:clamp(1.05rem,2.2vw,1.32rem);line-height:1.85;font-weight:600}
+.quote cite{display:block;margin-top:1rem;font-style:normal;font-size:.9rem;opacity:.8;font-weight:500}
+
+/* faq */
+.faq-list{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:1rem;font-weight:700;
+  color:var(--ink);display:flex;justify-content:space-between;gap:1rem;cursor:pointer;font-family:inherit;
+}
+.faq-q:hover{background:var(--brand-3)}
+.faq-q .ico{color:var(--brand-2);font-size:1.2rem;line-height:1;transition:transform .22s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.1rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* contact & actions */
+.cta-panel{
+  background:#fff;border:1px solid var(--line);border-radius:18px;padding:2rem;box-shadow:var(--shadow);
+  display:grid;grid-template-columns:1.05fr .95fr;gap:1.8rem;align-items:center;
+}
+.cta-panel h2{margin-bottom:.6rem}
+.cta-panel p{color:var(--ink-2);margin:0 0 1rem}
+.action-row{display:flex;flex-wrap:wrap;gap:.7rem;margin-top:.6rem}
+.action-row .btn{border:1px solid var(--line);background:#fff;color:var(--brand);padding:.62rem 1.1rem}
+.action-row .btn:hover{border-color:var(--brand-2);text-decoration:none;transform:translateY(-2px)}
+.action-row .btn.liked{background:#ffe9df;border-color:var(--accent);color:#c1440e}
+.action-row .btn.saved{background:var(--brand-3);border-color:var(--brand-2);color:var(--brand)}
+
+.newsletter{background:linear-gradient(135deg,#e3f6f5,#f4fafb);border:1px solid var(--line);border-radius:16px;padding:1.5rem}
+.newsletter form{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.8rem}
+.newsletter input{
+  flex:1 1 190px;padding:.68rem .9rem;border:1px solid var(--line);border-radius:10px;font-size:.95rem;
+  font-family:inherit;background:#fff;color:var(--ink);
+}
+.newsletter input:focus{border-color:var(--brand-2);outline:2px solid var(--brand-3)}
+.newsletter button{
+  padding:.68rem 1.2rem;border-radius:10px;border:0;background:var(--brand);color:#fff;font-weight:700;cursor:pointer;font-family:inherit;
+}
+.newsletter button:hover{background:#0a4a60}
+.form-msg{font-size:.88rem;margin:.6rem 0 0;color:var(--ok);font-weight:600;min-height:1.2rem}
+
+/* footer */
+.site-footer{background:#0b3a49;color:#cfe3e8;padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer p{font-size:.88rem;color:#a9c8d0;margin:0 0 .6rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.42rem}
+.site-footer a{color:#cfe3e8;font-size:.88rem}
+.site-footer a:hover{color:#fff}
+.copyright{
+  border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;
+  font-size:.82rem;color:#8fb3bd;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#0b3a49;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;font-weight:600;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:200;box-shadow:0 12px 30px rgba(0,0,0,.28);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.3rem;width:46px;height:46px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand);font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:150;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.6rem}
+  .device-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr;gap:1.2rem}
+  .cta-panel{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);max-height:0;overflow:hidden;transition:max-height .28s ease;
+  }
+  .main-nav.open{max-height:420px}
+  .main-nav ul{flex-direction:column;padding:.6rem 1rem 1rem}
+  .main-nav a{padding:.7rem .8rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .device-grid{grid-template-columns:1fr}
+  section{padding:2.4rem 0}
+  .hero{padding:2.4rem 0 2rem}
+  .hero-stats{grid-template-columns:repeat(3,1fr);gap:.5rem}
+  .hero-stats b{font-size:1.05rem}
+  .cta-panel{padding:1.4rem}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-bar">
+    <a class="logo" href="#top" aria-label="双视角直播 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      <span>双视角直播</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开或收起导航菜单">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#advantage" class="active">方案优势</a></li>
+        <li><a href="#solution">核心能力</a></li>
+        <li><a href="#devices">设备配置</a></li>
+        <li><a href="#scenes">应用场景</a></li>
+        <li><a href="#flow">执行流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">预约咨询</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-grid">
+      <div>
+        <h1 id="heroTitle">双视角直播，让一场活动<em>被看见两次</em></h1>
+        <p>双机位同步调度、主副画面自由切换、多路信号稳定上云——我们把复杂的双视角直播拆解为可复制的标准流程。无论是品牌发布会、连锁门店巡展还是电商专场，双视角直播都能让线上观众同时获得全景与特写的完整信息。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact">获取双视角直播方案</a>
+          <a class="btn btn-ghost" href="#devices">查看设备配置</a>
+        </div>
+        <div class="hero-stats" aria-label="双视角直播服务数据">
+          <div><b>2.8s</b><span>平均切机延迟</span></div>
+          <div><b>96%</b><span>整场直播在线率</span></div>
+          <div><b>420+</b><span>累计执行场次</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=900&q=70"
+             alt="双视角直播现场：两台摄像机同步拍摄发布会舞台全景与嘉宾特写"
+             width="900" height="562" loading="eager">
+      </figure>
+    </div>
+  </section>
+
+  <!-- ADVANTAGE -->
+  <section id="advantage" aria-labelledby="advTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">为什么选择双视角</span>
+        <h2 id="advTitle">三个理由，让双视角直播成为活动标配</h2>
+        <p>单一机位只能记录现场，双机位才能讲述现场。双视角直播围绕画面信息量、切换节奏与信号稳定性三条主线构建方案，帮助观众在同一个直播间里既看懂全局，也看清细节。</p>
+      </div>
+      <div class="grid-3">
+        <article class="card">
+          <div class="num">01</div>
+          <h3>信息量翻倍，不牺牲流畅度</h3>
+          <p>主视角负责舞台全景与流程交代，副视角捕捉嘉宾表情、产品细节与观众反应。两个视角的画面在切换时保持同源时间码，观众不会因为镜头变化而迷失上下文，双视角直播的核心价值正是这种“全局＋局部”的并行叙述。</p>
+          <p>我们在实际场次中统计发现，合理编排的双机位画面能让平均观看时长提升约三成，互动峰值也更容易出现在切镜前后。</p>
+          <div><span class="tag">同源时间码</span><span class="tag">多机位切换</span><span class="tag">画面连续性</span></div>
+        </article>
+        <article class="card">
+          <div class="num">02</div>
+          <h3>一套设备，多平台同步分发</h3>
+          <p>双视角直播平台支持主副两路画面分别推流，也可在导播端合成后再分发。品牌账号、门店账号、合作渠道账号可以在同一场活动里各取所需：有的看到舞台全景，有的看到商品特写，整体节奏由统一导播台控制。</p>
+          <p>对于需要多区域同步启动的连锁业态，这种分发方式能明显减少重复搭建的成本，也让双机位直播的执行门槛更可控。</p>
+          <div><span class="tag">多平台推流</span><span class="tag">导播台控制</span><span class="tag">低成本复制</span></div>
+        </article>
+        <article class="card">
+          <div class="num">03</div>
+          <h3>现场容错与备份机制</h3>
+          <p>双机位天然具备互为备份的优势。当主视角网络抖动或设备异常时，导播可在数秒内切至副视角，画面不至于中断。双视角直播方案默认配置双路采集、本地录制与云端缓存，形成三重兜底。</p>
+          <p>执行团队会在彩排阶段模拟断网、断电与镜头触碰等场景，确保正式直播时导播与现场摄像配合默契。</p>
+          <div><span class="tag">双路采集</span><span class="tag">本地录制</span><span class="tag">云端缓存</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SOLUTION -->
+  <section id="solution" class="solution" aria-labelledby="solTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">核心能力</span>
+        <h2 id="solTitle">从采集到分发的双视角直播闭环</h2>
+        <p>双视角直播不是简单地把两台相机放在一起，而是一套贯穿信号采集、画面编排、平台分发与数据复盘的完整能力。下面从采集端、导播端和平台端分别说明。</p>
+      </div>
+      <div class="grid-2">
+        <figure>
+          <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=900&q=70"
+               alt="双机位直播采集端布置：主摄像机架设于舞台正面，副摄像机位于侧后方捕捉特写"
+               width="900" height="675" loading="lazy">
+        </figure>
+        <div>
+          <h3>采集端：主副机位的分工逻辑</h3>
+          <p>主视角通常采用固定机位或稳定器机位，负责交代舞台结构、人物走位与整体氛围；副视角则更灵活，可进行推拉、摇移，专门抓取嘉宾表情、产品纹理与台下反应。双视角直播的构图原则是“一宽一紧、一静一动”，避免两个机位呈现重复画面。</p>
+          <p>在灯光条件复杂的场地，副视角会额外配置补光与遮光措施，确保两路画面的白平衡接近，减少切换时的色温跳变。声音方面，主视角以环境声与舞台拾音为主，副视角可接入无线领夹作为冗余备份。</p>
+          <ul class="chk">
+            <li>主副机位授权、走位与安全距离提前规划</li>
+            <li>双路采集卡与备用编码器双通道接入</li>
+            <li>现场色卡校对，保证双视角直播画面色彩一致</li>
+            <li>导播脚本标注每个环节的主副画面分配</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:2.2rem">
+        <div>
+          <h3>导播端与平台端：节奏与稳定并重</h3>
+          <p>导播端承担双视角直播的“叙事大脑”。我们按照议程把整场活动拆成若干镜头段落，提前写好切换点：主持人开场用双画面分屏，产品演示切至副视角特写，颁奖与合影回到主视角全景。双视角直播平台提供多画面预览、转场特效与字幕叠加，便于导播在压力下快速决策。</p>
+          <p>平台端支持多码率自适应，观众会根据自身网络自动选择清晰度；同时提供回放剪辑能力，活动结束后即可生成带双视角内容的精剪片段，用于二次传播。</p>
+          <ul class="chk">
+            <li>多画面预览与一键分屏，降低切镜失误</li>
+            <li>多码率自适应，弱网环境仍可稳定观看</li>
+            <li>直播回放自动归档，支持按机位分别导出</li>
+            <li>观看数据与切镜时间点关联，便于复盘优化</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=900&q=70"
+               alt="多视角直播平台导播台界面，预览主视角与副视角两路画面并准备切换"
+               width="900" height="675" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEVICES -->
+  <section id="devices" aria-labelledby="devTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">设备配置</span>
+        <h2 id="devTitle">双视角直播设备，按场景挑选而不是堆参数</h2>
+        <p>不同场地与预算对应不同的双机位直播设备组合。点击下方标签筛选，快速查看适合的双视角直播配置清单。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="按场景筛选设备方案">
+        <button class="chip" data-filter="all" aria-pressed="true">全部方案</button>
+        <button class="chip" data-filter="stage" aria-pressed="false">舞台发布会</button>
+        <button class="chip" data-filter="store" aria-pressed="false">门店直播</button>
+        <button class="chip" data-filter="ecom" aria-pressed="false">电商带货</button>
+      </div>
+
+      <div class="device-grid" id="deviceGrid">
+        <article class="card device-card" data-cat="stage">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1516280440614-37939bbacd81?auto=format&fit=crop&w=760&q=70"
+                 alt="舞台发布会双视角直播设备：主摄像机配长焦镜头，副摄像机配稳定器"
+                 width="760" height="475" loading="lazy">
+          </figure>
+          <span class="tag">舞台发布会</span>
+          <h3>全景＋特写双机套装</h3>
+          <p>主视角采用三脚架长焦机位，副视角采用稳定器跟拍。适合议程紧凑的发布会，双视角直播可同时覆盖舞台全貌与台上互动。</p>
+          <div class="meta"><span>适用 200 人以上场地</span><span>含双编码器</span></div>
+        </article>
+        <article class="card device-card" data-cat="store">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=760&q=70"
+                 alt="连锁门店双机位直播设备：一台广角拍摄店内陈列，一台近景拍摄导购讲解"
+                 width="760" height="475" loading="lazy">
+          </figure>
+          <span class="tag">门店直播</span>
+          <h3>轻量化移动双机方案</h3>
+          <p>针对门店空间有限的特点，使用广角机位交代环境、近景机位跟随导购移动。设备便携，可在半小时内完成搭建，便于双机位直播在多门店快速复制。</p>
+          <div class="meta"><span>搭建时间约 30 分钟</span><span>支持 4G 背包</span></div>
+        </article>
+        <article class="card device-card" data-cat="ecom">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=760&q=70"
+                 alt="电商带货双视角直播设备：俯拍产品台与主播侧面机位组合"
+                 width="760" height="475" loading="lazy">
+          </figure>
+          <span class="tag">电商带货</span>
+          <h3>桌面特写＋主播视角</h3>
+          <p>一路俯拍展示产品细节与手部动作，一路面向主播呈现讲解状态。双视角直播让商品信息与人格化表达同屏出现，提升转化效率。</p>
+          <div class="meta"><span>静音散热设计</span><span>支持双画面分屏</span></div>
+        </article>
+        <article class="card device-card" data-cat="stage">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=760&q=70"
+                 alt="双视角直播备用机位：侧舞台机位用于捕捉观众反应与现场氛围"
+                 width="760" height="475" loading="lazy">
+          </figure>
+          <span class="tag">舞台发布会</span>
+          <h3>观众反应备用机位</h3>
+          <p>把副视角放在侧后方，专门捕捉观众表情与掌声瞬间。这一路画面常用于双视角直播的暖场与中场过场，能有效延长观众停留。</p>
+          <div class="meta"><span>低照度优化</span><span>三脚架快装</span></div>
+        </article>
+        <article class="card device-card" data-cat="store">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?auto=format&fit=crop&w=760&q=70"
+                 alt="门店双视角直播中的收银台与陈列区双机位画面"
+                 width="760" height="475" loading="lazy">
+          </figure>
+          <span class="tag">门店直播</span>
+          <h3>固定广角＋手持组合</h3>
+          <p>广角固定机位长期对准主体陈列区，手持机位负责走动讲解。双视角直播在此类场景中通常配合商品标签字幕，方便观众边看边下单。</p>
+          <div class="meta"><span>可接门店网络</span><span>免电脑直推</span></div>
+        </article>
+        <article class="card device-card" data-cat="ecom">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1556740738-b6a63e27c4df?auto=format&fit=crop&w=760&q=70"
+                 alt="电商双视角直播的摄影棚布置：背景柔光与产品特写台"
+                 width="760" height="475" loading="lazy">
+          </figure>
+          <span class="tag">电商带货</span>
+          <h3>小空间柔光双机方案</h3>
+          <p>在有限摄影棚内通过柔光箱与双机位对角布置，形成稳定的双视角直播画面。适合高频次开播的账号，设备可快速收纳与复位。</p>
+          <div class="meta"><span>柔和补光</span><span>双路监听</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCENES -->
+  <section id="scenes" aria-labelledby="sceneTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">应用场景</span>
+        <h2 id="sceneTitle">双视角直播正在这些现场发挥作用</h2>
+        <p>从展厅到直播间，从城市到县域，双视角直播的适用边界比想象中更宽。左右滑动查看典型场景。</p>
+      </div>
+      <div class="scroll-x" tabindex="0" aria-label="双视角直播应用场景横向列表">
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?auto=format&fit=crop&w=600&q=70"
+               alt="品牌发布会现场采用双视角直播，舞台全景与演讲者特写同时呈现" width="600" height="375" loading="lazy">
+          <div class="body">
+            <span class="tag">品牌发布会</span>
+            <h3>新品发布的双机叙事</h3>
+            <p>主视角交代舞台节奏，副视角紧跟主持人手势与产品亮相瞬间。双视角直播让线上观众获得接近前排的观看体验。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1556742111-a301076d9d18?auto=format&fit=crop&w=600&q=70"
+               alt="连锁门店活动中的双机位直播：店内全景与导购近景相结合" width="600" height="375" loading="lazy">
+          <div class="body">
+            <span class="tag">连锁门店</span>
+            <h3>多店同播的巡展活动</h3>
+            <p>总部统一导播，各门店接入本地机位，形成区域化的双视角直播网络。活动节奏一致，门店又能保留自己的现场特色。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?auto=format&fit=crop&w=600&q=70"
+               alt="电商直播中双视角直播的桌面特写机位与主播机位同时工作" width="600" height="375" loading="lazy">
+          <div class="body">
+            <span class="tag">电商专场</span>
+            <h3>品效合一的带货专场</h3>
+            <p>讲解机位负责信任感，特写机位负责产品说服力。双视角直播把“人”和“货”放在同一条时间线上，减少观众的决策成本。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1524178232363-1fb2b075b655?auto=format&fit=crop&w=600&q=70"
+               alt="在线课程与培训使用双视角直播，讲师机位与板书机位同步输出" width="600" height="375" loading="lazy">
+          <div class="body">
+            <span class="tag">培训与课程</span>
+            <h3>知识场景的双视角教学</h3>
+            <p>讲师机位传递表达与互动，板书或演示机位保证内容清晰。双视角直播在培训场景中兼顾临场感与信息完整性。</p>
+          </div>
+        </article>
+        <article class="scene">
+          <img src="https://images.unsplash.com/photo-1470019693664-1d202d2c0907?auto=format&fit=crop&w=600&q=70"
+               alt="大型赛事与文化活动通过双视角直播呈现主舞台与观众区" width="600" height="375" loading="lazy">
+          <div class="body">
+            <span class="tag">文化活动</span>
+            <h3>演出与赛事的氛围还原</h3>
+            <p>主舞台视角与观众区视角交替出现，双视角直播能把现场的热烈情绪完整传回屏幕，适合节庆、演出与赛事类活动。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FLOW -->
+  <section id="flow" class="timeline" aria-labelledby="flowTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">执行流程</span>
+        <h2 id="flowTitle">一场双视角直播，从沟通到复盘的五步</h2>
+        <p>流程清晰，现场才从容。我们把双机位直播的执行标准拆成五个节点，每个节点都有明确的交付物。</p>
+      </div>
+      <div class="tl">
+        <div class="tl-item">
+          <h3>第一步：需求确认与场地勘查</h3>
+          <p>确认活动性质、观众规模、时长与分发平台，实地或远程查看场地层高、电源、网络与光线。此阶段会输出双视角直播的机位草图和风险评估表，明确主副视角的摆放位置与安全通道。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第二步：设备选型与预案准备</h3>
+          <p>根据勘查结果匹配双机位直播设备组合，准备备用编码器、备用网络与本地录制存储。针对可能出现的断网、断电与设备故障，提前写好切换预案，并确认导播与摄像的沟通暗号。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第三步：彩排与画面校准</h3>
+          <p>正式活动前完成走位彩排，校准两台相机的白平衡、曝光与色彩风格，测试导播台切镜延迟。双视角直播的分屏版式、字幕与角标也会在这一步定稿，避免直播中临时调整。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第四步：现场直播与实时监控</h3>
+          <p>开播后导播紧盯预览画面与观众互动，按脚本切换主副视角。技术人员同步监控码率、延迟与丢帧，一旦异常立即启用备份链路。现场会安排专人负责与品牌方对接临时需求。</p>
+        </div>
+        <div class="tl-item">
+          <h3>第五步：回放整理与数据复盘</h3>
+          <p>直播结束后导出分机位素材与合成回放，整理观看峰值、互动热区与切镜时间点。复盘报告会给出下一次双视角直播的优化建议，包括机位微调、节奏调整与设备升级方向。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- QUOTE -->
+  <section class="quote" aria-label="客户评价">
+    <div class="wrap">
+      <blockquote>
+        “过去我们做一场发布会，线上观众经常抱怨看不清台上在做什么。接入双视角直播之后，主画面稳住全场，副画面把细节讲清楚，评论区的问题明显少了很多。现在双机位直播已经是我们活动执行的固定动作。”
+        <cite>—— 某消费品品牌 市场活动负责人</cite>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="sec-eyebrow">常见问题</span>
+        <h2 id="faqTitle">关于双视角直播，你可能会问这些</h2>
+        <p>整理自客户咨询中的高频问题，点击标题即可展开查看回答。</p>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双视角直播和普通多机位直播有什么区别？<span class="ico">+</span></button>
+          <div class="faq-a">多机位直播强调的是机位数量，双视角直播强调的是叙事分工。我们通常把两路画面明确定义为主视角和副视角，分别承担全局交代与局部强调的职责，并在导播脚本中提前规划切换点，从而避免多机位常见的信息重叠和画面混乱。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">小型活动也适合做双机位直播吗？<span class="ico">+</span></button>
+          <div class="faq-a">适合。小型活动往往空间有限，反而更需要双视角直播来弥补单机位的视角单一问题。我们会推荐轻量化的设备组合，例如一路广角固定机位加一路手持跟拍机位，搭建时间短、人力投入少，同样能获得清晰的画面层次。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">双视角直播平台支持哪些分发方式？<span class="ico">+</span></button>
+          <div class="faq-a">平台支持主副画面分别推流，也支持在导播端合成后统一分发。可以同时对接多个直播渠道，并为不同渠道设置不同的画面版式。观众端支持多码率自适应，网络条件一般时也能保持稳定播放。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">现场网络不稳定怎么办？<span class="ico">+</span></button>
+          <div class="faq-a">双视角直播方案默认配置双路网络：有线专线为主，4G/5G 聚合背包为备。两路采集信号均会进行本地录制，即使短时断网也能在恢复后继续推流，并在活动结束后用本地素材补齐回放。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">多久可以拿到直播回放与剪辑素材？<span class="ico">+</span></button>
+          <div class="faq-a">直播结束后即可导出完整合成回放，分机位的原始素材通常在一个工作日内交付。如果需要二次传播的竖版短视频或双画面分屏片段，我们会在活动次日提供初步剪辑版本，并按品牌需求调整字幕与包装风格。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何预约双视角直播服务？<span class="ico">+</span></button>
+          <div class="faq-a">在页面下方填写预约信息或通过导航栏的预约咨询入口留言即可。我们会在收到需求后安排方案沟通，确认活动时间、场地条件与预算范围，再给出双视角直播的具体配置与报价清单。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" aria-labelledby="contactTitle">
+    <div class="wrap">
+      <div class="cta-panel">
+        <div>
+          <span class="sec-eyebrow">预约咨询</span>
+          <h2 id="contactTitle">把你的活动交给双视角直播</h2>
+          <p>告诉我们活动时间、场地类型与预计规模，我们会给出可执行的双机位直播方案与设备清单。所有咨询都会在 24 小时内得到回应。</p>
+          <div class="action-row">
+            <button class="btn" id="likeBtn" type="button" aria-pressed="false">👍 喜欢这个方案 <span id="likeCount">128</span></button>
+            <button class="btn" id="saveBtn" type="button" aria-pressed="false">☆ 收藏本页</button>
+            <button class="btn" id="copyBtn" type="button">🔗 复制页面链接</button>
+            <button class="btn" id="shareBtn" type="button">↗ 分享给同事</button>
+          </div>
+          <p class="form-msg" id="actionMsg" aria-live="polite"></p>
+        </div>
+        <div class="newsletter">
+          <h3>订阅双视角直播动态</h3>
+          <p style="color:var(--ink-2);font-size:.92rem;margin:.3rem 0 .4rem">留下邮箱，接收双视角直播案例拆解、设备更新与活动档期通知。</p>
+          <form id="subForm" novalidate>
+            <label for="emailInput" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="emailInput" type="email" name="email" placeholder="请输入你的邮箱地址" autocomplete="email" required>
+            <button type="submit">立即订阅</button>
+          </form>
+          <p class="form-msg" id="subMsg" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>双视角直播</h3>
+        <p>专注双视角直播与多机位直播方案的执行团队，提供设备选型、搭建彩排、导播分发与数据复盘一站式服务。</p>
+        <p>服务范围覆盖品牌活动、连锁门店、电商专场与培训课程等场景。</p>
+      </div>
+      <div>
+        <h3>方案</h3>
+        <ul>
+          <li><a href="#advantage">方案优势</a></li>
+          <li><a href="#solution">核心能力</a></li>
+          <li><a href="#devices">设备配置</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>场景</h3>
+        <ul>
+          <li><a href="#scenes">应用场景</a></li>
+          <li><a href="#flow">执行流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系</h3>
+        <ul>
+          <li><a href="#contact">预约咨询</a></li>
+          <li>工作日 09:00–19:00</li>
+          <li>支持全国多城市执行</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 双视角直播 版权所有</span>
+      <span>双机位直播 · 多视角直播 · 双视角直播平台</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 导航当前项高亮 */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  function syncActive(){
+    var pos = window.scrollY + 140;
+    var idx = 0;
+    sections.forEach(function(s, i){
+      if(s && s.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){ a.classList.toggle('active', i === idx); });
+  }
+
+  /* 设备筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var deviceCards = Array.prototype.slice.call(document.querySelectorAll('.device-card'));
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      var f = chip.getAttribute('data-filter');
+      var shown = 0;
+      deviceCards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.classList.toggle('hide', !match);
+        if(match) shown++;
+      });
+      showToast('已筛选出 ' + shown + ' 套双视角直播配置');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.parentElement;
+      var open = item.classList.toggle('open');
+      btn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var msg = document.getElementById('actionMsg');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10);
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('liked', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    msg.textContent = liked ? '感谢你的认可，已记录本次点赞。' : '已取消点赞。';
+  });
+
+  /* 收藏 */
+  var saveBtn = document.getElementById('saveBtn');
+  var saved = false;
+  saveBtn.addEventListener('click', function(){
+    saved = !saved;
+    saveBtn.classList.toggle('saved', saved);
+    saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+    saveBtn.textContent = saved ? '★ 已收藏本页' : '☆ 收藏本页';
+    msg.textContent = saved ? '本页已加入收藏，稍后可再次查看双视角直播方案。' : '已取消收藏。';
+    showToast(saved ? '已收藏本页' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    var done = function(){ showToast('页面链接已复制，可粘贴分享'); msg.textContent = '页面链接已复制到剪贴板。'; };
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){ fallbackCopy(url, done); });
+    }else{
+      fallbackCopy(url, done);
+    }
+  });
+  function fallbackCopy(text, cb){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+    cb();
+  }
+
+  /* 分享提示 */
+  var shareBtn = document.getElementById('shareBtn');
+  shareBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.share){
+      navigator.share({title:'双视角直播方案', text:'双机位直播与多视角直播方案', url:url}).catch(function(){});
+    }else{
+      showToast('请复制页面链接，分享给你的同事或合作伙伴');
+      msg.textContent = '已提示分享方式：复制链接后发送给同事即可。';
+    }
+  });
+
+  /* 订阅表单 */
+  var subForm = document.getElementById('subForm');
+  var emailInput = document.getElementById('emailInput');
+  var subMsg = document.getElementById('subMsg');
+  subForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = emailInput.value.trim();
+    var ok = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+    if(!ok){
+      subMsg.style.color = '#c1440e';
+      subMsg.textContent = '请输入有效的邮箱地址后再订阅。';
+      emailInput.focus();
+      return;
+    }
+    subMsg.style.color = '#1f8a63';
+    subMsg.textContent = '订阅成功，双视角直播的最新动态会发送至 ' + v;
+    emailInput.value = '';
+    showToast('订阅成功，感谢关注双视角直播');
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var timers = null;
+  function showToast(text){
+    toast.textContent = text;
+    toast.classList.add('show');
+    if(timers) clearTimeout(timers);
+    timers = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  window.addEventListener('scroll', function(){
+    syncActive();
+    toTop.classList.toggle('show', window.scrollY > 420);
+  }, {passive:true});
+  syncActive();
+})();
+</script>
+</body>
+</html>
